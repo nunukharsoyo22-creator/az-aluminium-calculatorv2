@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909"><title>AZ Aluminium Calculator | Alfarezi.id</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">AZ ALUMINIUM CALCULATOR</div><div class="sub">ALFAREZI.ID · KALKULATOR PRODUKSI</div></header>
+<main>
+<section class="panel">
+<h1>Hitung kebutuhan bahan</h1>
+<p class="muted">Masukkan ukuran opening dalam cm.</p>
+<div class="fields">
+<label>Jenis pekerjaan<select id="category"><option value="pintu">Pintu</option><option value="jendela">Jendela</option><option value="partisi">Partisi</option></select></label>
+<label>Model<select id="model"></select></label>
+<label>Lebar opening (cm)<input id="width" type="number" min="0.1" step="0.1" value="90"></label>
+<label>Tinggi opening (cm)<input id="height" type="number" min="0.1" step="0.1" value="200"></label>
+<label>Ukuran kusen<select id="frame"><option value="4">4 inch</option><option value="3">3 inch</option></select></label>
+<label id="profileField">Profil daun<select id="profile"><option value="6">6 cm</option><option value="8">8 cm</option></select></label>
+<label id="countField">Jumlah daun / panel<select id="count"><option value="1">1</option><option value="2" selected>2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label id="fillField">Jenis isian<select id="fill"><option>Kaca</option><option>Spandrel</option><option>ACP</option></select></label>
+</div>
+<div class="buttons"><button id="calculate">Hitung bahan</button><button class="alt" id="print">Cetak hasil</button><button class="alt" id="reset">Reset</button></div>
+<p class="hint">Aksesori diinput manual. Verifikasi hasil sebelum dijadikan ukuran potong produksi.</p>
+</section>
+<section class="panel"><div class="resultHead"><h2>Hasil perhitungan</h2><button class="alt" id="copy">Salin hasil</button></div><pre id="result">Hasil akan muncul di sini.</pre></section>
+</main><footer>AZ ALUMINIUM CALCULATOR · ALFAREZI.ID</footer>
+<script src="app.js"></script>
+</body></html>
